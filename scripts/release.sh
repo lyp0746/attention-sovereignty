@@ -21,6 +21,7 @@ copy output/book.html         "$REL/$BASE.html"
 copy output/book-ereader.html "$REL/$BASE-ereader.html"
 copy output/markdown/book.md  "$REL/$BASE.md"
 copy assets/svg/cover.svg     "$REL/cover.svg"
+copy assets/attention-sovereignty-station.html "$REL/注意力的主权.html"
 
 if [ -d output/markdown ]; then
   mkdir -p "$REL/$BASE-markdown"; cp -r output/markdown/. "$REL/$BASE-markdown/"
@@ -53,6 +54,7 @@ cover.svg          封面
 修订说明.md        本版修订与缺口
 数据缺口清单.md    本书的缺口、边界与可改写条件
 欢迎补充数据.md    可提交补充材料的清单
+注意力的主权.html  工作台（读/图/沙盘/裁决/问）——与 assets/attention-sovereignty-station.html 同源
 SHA256SUMS         本目录所有文件的校验和
 明确不包含：analysis/ 脚本、data/ 原始数据、source/ 源文件、*.py。
 EOF

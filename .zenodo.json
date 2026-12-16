@@ -1,0 +1,164 @@
+{
+  "title": "注意力的主权：从火候到算法——注意力体制的三层漂移 / The Sovereignty of Attention: From Fire-Timing to Algorithms — Three Layers of Attention Regimes",
+  "description": "<p><b>中文摘要。</b>《注意力的主权：从火候到算法——注意力体制的三层漂移》把注意力写成一份<b>有限的预算</b>，再用它读一部跨层的历史：身体技术层（内丹的火候与耐受、瑜伽的次第、正念的脱敏）、宗教编码层（大罗与摩罗、精气神、因陀罗网）、政治经济层（修道院日课、印刷的线性阅读、注意力商人、平台算法、生成式 AI）。本书不写“注意力越来越被剥削”的单线哀歌，也不把三层的答案合成一个本源；它逐层问同一句话：它把什么划进“注意力”，又把什么划到了外面。</p>\n<p><b>核心主张。</b>一、注意力是预算不是意志：有上界、会疲劳、会受伤。二、“罗”只有一个功能核心（捕鸟之网），没有可考的单一本义；大、太、泰与“太一”不靠字形相接。三、外丹经文已把身体写成被炼的一方，换的是手段与钟，不是对象；火候是一个会波动的过程的命名，可传的只是词，读数写不下来；耐受是支付手段；失传“判不出”。四、宗教编码层的失败判据在体系内部；一条写得出来的否证线（F1）判不出。五、四套钟（日课、印刷、商人与通知）各有各的尺度，各自缺一块读数。六、被计量的是次数，付出的是承受：两本账单位不同，只能对照；“通胀”只能作条件句；“不可替代”的是“要有人承受”，不是“注意力”这个词；暗线没写成通史，缺的是一把共同的尺。七、主权作为制度要回答三问（谁来核、判据是什么、代价归谁）；三条预言挂账，一条判不出。</p>\n<p><b>结构。</b>六部分：第一项预算、火候、编码、钟、开采与计量、主权；附录 B（数据与复现）、C（协议与稳健性）、D（可证伪登记簿，F1—F6）、E（工具与清单）、F（证据与数据缺口）；后置六件（结语、通俗导读、后记、系列互引、术语表、参考文献与延伸阅读）。正文有十八幅矢量插图与六十张对照表；每章八段（主提问框→场景→导论→机制→表／图→反例→本章小结→一句话带走）。</p>\n<p><b>读法。</b>六个提问——看见、记住、跟上、选择、讲述、临界——每章只用一个作主提问，其余五个作背景；每章末问一句“它让出了什么”。六个核心是六个提问，不是六个裁判；它们没有资格替读者下判断。</p>\n<p><b>证据。</b>所有结论标 A／B／C 三级：A＝原文命中或元数据已核；B＝摘要级读数或稳定公开估计（有争议）；C＝稀疏·构造·思辨。C 级一律写成条件句；“判不出”“未核”“未取到”“无读数”照实留在正文与附录。登记簿 F1—F6 逐条写明条件句、推翻条件与查法；F1、F1a、F2 判不出，F3、F4、F5、F6 未核读。</p>\n<p><b>本版。</b>2026-12-16 首版成稿。原文与读数来自公开文本与数据（维基文库、Kanripo、CBETA、OpenAlex／Crossref／EuropePMC、OWID、维基百科）；逐条核查状态记在仓库 <code>docs/</code> 与附录 F，不随发布包分发；本版不写页数与件数，只写指针。</p>\n<p><b>纪律。</b>结论强度不超过证据强度；已发布的 DOI 与资产名不改名，修订只发新版本；不做疗效判决、不给医疗或修行建议、不做政策处方、不评价在世公司或个人；凡作者读法与构造，一律标 C 并写成条件句。</p>\n<p><b>边界。</b>本书停在三处空格（记住 F2、跟上、临界 F1／F1a）与四个缺读数（日课的分钟、历史的阅读时长、商人的账目、平台的毫秒口径）之前，不越过去；它没有写出一部通史，也没有交出统一理论与处方。</p>\n<p><b>交付。</b>印刷版 PDF、电子阅读版 PDF、EPUB 3、网页版 HTML、合并与分文件 Markdown、封面、工作台（读／图／沙盘／裁决／问）、发布包清单与校验和；源代码、构建脚本与数据快照在 GitHub 仓库（内容 CC BY 4.0，代码 MIT）。</p>\n<p><b>版本信息。</b>2026-12-16 首版。概念 DOI 与版本 DOI 见本记录页；后续修订只发新版本，概念 DOI 不变。</p>\n<p><b>Abstract.</b> The Sovereignty of Attention: From Fire-Timing to Algorithms — Three Layers of Attention Regimes treats attention as a <b>finite budget</b> and uses it to read a history across three layers: body technique (the fire-timing and endurance of inner alchemy, the stages of yoga, the desensitisation of mindfulness), religious coding (Daluo and Mara, jing-qi-shen, Indra's net), and political economy (monastic hours, linear reading in print, the attention merchant, platform algorithms, generative AI). It writes no single-line elegy of ever-increasing exploitation, and it refuses to collapse the three layers into one origin; layer by layer it asks the same question: what does this draw into “attention”, and what does it put outside?</p>\n<p><b>Core claims.</b> (1) Attention is a budget, not will: it has an upper bound, it tires, it is injured. (2) “Luo” has one functional core — a net for catching birds — and no recoverable single original meaning; da, tai, tai and “Taiyi” are not linked by glyph. (3) External-alchemy texts already make the body the thing worked on; what changed is the means and the clock, not the object. Fire-timing names a fluctuating process; what can be written down is the word, not the reading. Endurance is the means of payment; the loss of the craft is undecidable. (4) The failure criteria of the religious-coding layer lie inside the system; a falsifiable line that can be written (F1) comes out undecidable. (5) Four clocks (monastic hours, print, the merchant, notifications) have four scales and each lacks one reading. (6) What is measured is counts; what is paid is bearing: the two ledgers have different units and can only be juxtaposed; “attention inflation” stays a conditional; what cannot be replaced is “someone has to bear it”, not the word “attention”; the hidden line has no general history because there is no common ruler. (7) Sovereignty as an institution must answer three questions — who audits, what the criterion is, who pays; three predictions are registered, one is undecidable.</p>\n<p><b>Structure.</b> Six parts: the first budget; fire-timing; coding; clocks; extraction and measurement; sovereignty. Appendices B (data and reproduction), C (protocol and robustness), D (falsifiability register, F1—F6), E (tools and checklists), F (gaps in evidence and data); six back-matter pieces (epilogue, popular guide, afterword, series, glossary, references). The body carries eighteen vector figures and sixty comparison tables; every chapter has eight parts (main question, scene, introduction, mechanism, table/figure, counterexample, chapter summary, one-line takeaway).</p>\n<p><b>How to read.</b> Six questions — seeing, remembering, keeping up, choosing, telling, criticality — one per chapter as the main question, the other five as background; every chapter ends by asking what it gave up. The six cores are six questions, not six judges; they have no authority to judge for the reader.</p>\n<p><b>Evidence.</b> Every claim carries an A/B/C grade: A = text hit or verified metadata; B = abstract-level reading or a stable public estimate (contested); C = sparse, constructed, speculative. Grade C is always phrased as a conditional; “undecidable”, “unverified”, “not obtained” and “no reading” stay in the body and appendices. Register entries F1—F6 state a conditional, a refutation condition and how to check; F1, F1a and F2 are undecidable, F3, F4, F5 and F6 are unread.</p>\n<p><b>This edition.</b> First edition, 2026-12-16. Texts and readings come from public sources (Wikisource, Kanripo, CBETA, OpenAlex / Crossref / EuropePMC, OWID, Wikipedia); per-item verification status is recorded in the repository <code>docs/</code> and Appendix F and is not shipped in the release package. This edition states pointers, not page counts or item counts.</p>\n<p><b>Discipline.</b> Conclusion strength does not exceed evidence strength; published DOIs and asset names are not renamed, revisions only appear as new versions; no verdicts on efficacy, no medical or practice advice, no policy prescriptions, no assessment of living companies or persons; author readings and constructions are graded C and written as conditionals.</p>\n<p><b>Boundaries.</b> The book stops before three blanks (remembering: F2; keeping up; criticality: F1/F1a) and four missing readings (minutes of the monastic day, historical reading time, the merchant's accounts, the platform's millisecond window). It has not written a general history, and it hands over neither a unified theory nor a prescription.</p>\n<p><b>Deliverables.</b> Print PDF, e-reader PDF, EPUB 3, single-file HTML, merged and per-file Markdown, cover, a workbench page (read / figures / sandbox / verdicts / ask), release manifest and checksums; source, build scripts and data snapshots are on GitHub (content CC BY 4.0, code MIT).</p>\n<p><b>Edition.</b> First edition, 2026-12-16. Concept DOI and version DOI are on this record page; later revisions are issued as new versions with the concept DOI unchanged.</p>",
+  "creators": [
+    {
+      "name": "李毅芃",
+      "affiliation": "独立研究者 / Independent Researcher"
+    }
+  ],
+  "keywords": [
+    "注意力",
+    "注意力体制",
+    "三层",
+    "火候",
+    "内丹",
+    "大罗",
+    "摩罗",
+    "因陀罗网",
+    "正念",
+    "注意力经济",
+    "六个核心",
+    "真善美",
+    "人文关怀",
+    "科普",
+    "attention",
+    "attention regimes",
+    "fire-timing",
+    "inner alchemy",
+    "mindfulness",
+    "attention economy",
+    "six cores",
+    "popular science"
+  ],
+  "subjects": [
+    {
+      "term": "注意力 Attention",
+      "scheme": "custom"
+    },
+    {
+      "term": "心理学史 History of Psychology",
+      "scheme": "custom"
+    },
+    {
+      "term": "宗教史 History of Religion",
+      "scheme": "custom"
+    },
+    {
+      "term": "道教 Taoism",
+      "scheme": "custom"
+    },
+    {
+      "term": "科学方法论 Scientific Methodology",
+      "scheme": "custom"
+    },
+    {
+      "term": "科学普及 Popular Science",
+      "scheme": "custom"
+    }
+  ],
+  "notes": "科普专著。2026-12-16 首版；六部分；附录 B—F；后置六件；十八幅插图、六十张表。证据等级 A／B／C；判不出、未核、未取到照实写。",
+  "license": "CC-BY-4.0",
+  "upload_type": "publication",
+  "publication_type": "book",
+  "language": "zho",
+  "access_right": "open",
+  "publication_date": "2026-12-16",
+  "version": "2026-12-16",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/lyp0746/attention-sovereignty",
+      "relation": "isSupplementedBy",
+      "resource_type": "software",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://github.com/lyp0746/series-workspace",
+      "relation": "isPartOf",
+      "resource_type": "software",
+      "scheme": "url"
+    },
+    {
+      "identifier": "10.5281/zenodo.23613406",
+      "relation": "isPartOf",
+      "resource_type": "publication",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.5281/zenodo.24739716",
+      "relation": "references",
+      "resource_type": "publication",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.5281/zenodo.24739681",
+      "relation": "references",
+      "resource_type": "publication",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.5281/zenodo.24739556",
+      "relation": "references",
+      "resource_type": "publication",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.5281/zenodo.24739795",
+      "relation": "references",
+      "resource_type": "publication",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.5281/zenodo.24739872",
+      "relation": "references",
+      "resource_type": "publication",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.5281/zenodo.24740014",
+      "relation": "references",
+      "resource_type": "publication",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.5281/zenodo.24740187",
+      "relation": "references",
+      "resource_type": "publication",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.5281/zenodo.24740221",
+      "relation": "references",
+      "resource_type": "publication",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.5281/zenodo.24740306",
+      "relation": "references",
+      "resource_type": "publication",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.5281/zenodo.25249856",
+      "relation": "references",
+      "resource_type": "publication",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.5281/zenodo.25248823",
+      "relation": "references",
+      "resource_type": "publication",
+      "scheme": "doi"
+    }
+  ],
+  "publisher": "独立出版 / Independently published",
+  "rights": "cc-by-4.0",
+  "languages": [
+    {
+      "id": "zho"
+    }
+  ],
+  "resource_type": {
+    "id": "publication-book"
+  }
+}

@@ -13,6 +13,9 @@ authors:
 date-released: "2026-12-16"
 version: "2026-12-16"
 license: CC-BY-4.0
+doi: 10.5281/zenodo.25302895
+concept-doi: 10.5281/zenodo.25302892
+url: "https://doi.org/10.5281/zenodo.25302895"
 repository-code: "https://github.com/lyp0746/attention-sovereignty"
 keywords:
   - "注意力"
