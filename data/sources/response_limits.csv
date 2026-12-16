@@ -1,0 +1,4 @@
+id,引文,含义,出处,URL,等级
+N01,"0.1 second is about the limit for having the user feel that the system is reacting instantaneously , meaning that no special feedback is necessary except to display the result.",0.1 秒：感觉系统在即时响应（无特殊反馈需要）,"Nielsen, Response Times: The 3 Important Limits (NN/g)",https://www.nngroup.com/articles/response-times-3-important-limits/,B−（行业规范文章，非同行评议）
+N02,"1.0 second is about the limit for the user's flow of thought to stay uninterrupted, even though the user will notice the delay.",1 秒：用户思路不被打断的上限（需提示）,"Nielsen, Response Times: The 3 Important Limits (NN/g)",https://www.nngroup.com/articles/response-times-3-important-limits/,B−（行业规范文章，非同行评议）
+N03,10 seconds is about the limit for keeping the user's attention focused on the dialogue.,10 秒：注意力开始飘走的上限,"Nielsen, Response Times: The 3 Important Limits (NN/g)",https://www.nngroup.com/articles/response-times-3-important-limits/,B−（行业规范文章，非同行评议）

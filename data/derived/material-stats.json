@@ -1,0 +1,468 @@
+{
+ "snapshot": "罗字上古本义_快照2026-12-16.md",
+ "snapshot_date": "2026-12-16",
+ "turns": 55,
+ "cn": {
+  "questions": 2355,
+  "answers": 60656,
+  "thinking_blocks": 14874,
+  "total_hanzi": 63254
+ },
+ "urls": 178,
+ "distinct_hosts": 80,
+ "thinking_blocks": 55,
+ "blocks": {
+  "1-20": {
+   "q_cn": 731,
+   "a_cn": 23326,
+   "urls": 103
+  },
+  "21-55": {
+   "q_cn": 1624,
+   "a_cn": 37330,
+   "urls": 75
+  }
+ },
+ "per_turn": [
+  {
+   "turn": 1,
+   "q_cn": 31,
+   "a_cn": 1083,
+   "urls": 10,
+   "has_think": true,
+   "block": "二手转述（1—20）"
+  },
+  {
+   "turn": 2,
+   "q_cn": 27,
+   "a_cn": 1155,
+   "urls": 6,
+   "has_think": true,
+   "block": "二手转述（1—20）"
+  },
+  {
+   "turn": 3,
+   "q_cn": 34,
+   "a_cn": 862,
+   "urls": 10,
+   "has_think": true,
+   "block": "二手转述（1—20）"
+  },
+  {
+   "turn": 4,
+   "q_cn": 64,
+   "a_cn": 897,
+   "urls": 7,
+   "has_think": true,
+   "block": "二手转述（1—20）"
+  },
+  {
+   "turn": 5,
+   "q_cn": 51,
+   "a_cn": 972,
+   "urls": 6,
+   "has_think": true,
+   "block": "二手转述（1—20）"
+  },
+  {
+   "turn": 6,
+   "q_cn": 55,
+   "a_cn": 1366,
+   "urls": 8,
+   "has_think": true,
+   "block": "二手转述（1—20）"
+  },
+  {
+   "turn": 7,
+   "q_cn": 79,
+   "a_cn": 1986,
+   "urls": 13,
+   "has_think": true,
+   "block": "二手转述（1—20）"
+  },
+  {
+   "turn": 8,
+   "q_cn": 29,
+   "a_cn": 1089,
+   "urls": 4,
+   "has_think": true,
+   "block": "二手转述（1—20）"
+  },
+  {
+   "turn": 9,
+   "q_cn": 30,
+   "a_cn": 1025,
+   "urls": 0,
+   "has_think": true,
+   "block": "二手转述（1—20）"
+  },
+  {
+   "turn": 10,
+   "q_cn": 46,
+   "a_cn": 1301,
+   "urls": 0,
+   "has_think": true,
+   "block": "二手转述（1—20）"
+  },
+  {
+   "turn": 11,
+   "q_cn": 27,
+   "a_cn": 827,
+   "urls": 5,
+   "has_think": true,
+   "block": "二手转述（1—20）"
+  },
+  {
+   "turn": 12,
+   "q_cn": 19,
+   "a_cn": 1975,
+   "urls": 0,
+   "has_think": true,
+   "block": "二手转述（1—20）"
+  },
+  {
+   "turn": 13,
+   "q_cn": 68,
+   "a_cn": 2071,
+   "urls": 0,
+   "has_think": true,
+   "block": "二手转述（1—20）"
+  },
+  {
+   "turn": 14,
+   "q_cn": 25,
+   "a_cn": 889,
+   "urls": 0,
+   "has_think": true,
+   "block": "二手转述（1—20）"
+  },
+  {
+   "turn": 15,
+   "q_cn": 35,
+   "a_cn": 930,
+   "urls": 8,
+   "has_think": true,
+   "block": "二手转述（1—20）"
+  },
+  {
+   "turn": 16,
+   "q_cn": 52,
+   "a_cn": 1248,
+   "urls": 0,
+   "has_think": true,
+   "block": "二手转述（1—20）"
+  },
+  {
+   "turn": 17,
+   "q_cn": 9,
+   "a_cn": 1140,
+   "urls": 5,
+   "has_think": true,
+   "block": "二手转述（1—20）"
+  },
+  {
+   "turn": 18,
+   "q_cn": 8,
+   "a_cn": 811,
+   "urls": 8,
+   "has_think": true,
+   "block": "二手转述（1—20）"
+  },
+  {
+   "turn": 19,
+   "q_cn": 15,
+   "a_cn": 764,
+   "urls": 3,
+   "has_think": true,
+   "block": "二手转述（1—20）"
+  },
+  {
+   "turn": 20,
+   "q_cn": 27,
+   "a_cn": 935,
+   "urls": 10,
+   "has_think": true,
+   "block": "二手转述（1—20）"
+  },
+  {
+   "turn": 21,
+   "q_cn": 44,
+   "a_cn": 1460,
+   "urls": 0,
+   "has_think": true,
+   "block": "作者还原与框架（21—55）"
+  },
+  {
+   "turn": 22,
+   "q_cn": 43,
+   "a_cn": 1413,
+   "urls": 0,
+   "has_think": true,
+   "block": "作者还原与框架（21—55）"
+  },
+  {
+   "turn": 23,
+   "q_cn": 50,
+   "a_cn": 1304,
+   "urls": 0,
+   "has_think": true,
+   "block": "作者还原与框架（21—55）"
+  },
+  {
+   "turn": 24,
+   "q_cn": 41,
+   "a_cn": 1310,
+   "urls": 0,
+   "has_think": true,
+   "block": "作者还原与框架（21—55）"
+  },
+  {
+   "turn": 25,
+   "q_cn": 40,
+   "a_cn": 649,
+   "urls": 0,
+   "has_think": true,
+   "block": "作者还原与框架（21—55）"
+  },
+  {
+   "turn": 26,
+   "q_cn": 44,
+   "a_cn": 928,
+   "urls": 7,
+   "has_think": true,
+   "block": "作者还原与框架（21—55）"
+  },
+  {
+   "turn": 27,
+   "q_cn": 73,
+   "a_cn": 1033,
+   "urls": 6,
+   "has_think": true,
+   "block": "作者还原与框架（21—55）"
+  },
+  {
+   "turn": 28,
+   "q_cn": 13,
+   "a_cn": 547,
+   "urls": 0,
+   "has_think": true,
+   "block": "作者还原与框架（21—55）"
+  },
+  {
+   "turn": 29,
+   "q_cn": 42,
+   "a_cn": 1042,
+   "urls": 7,
+   "has_think": true,
+   "block": "作者还原与框架（21—55）"
+  },
+  {
+   "turn": 30,
+   "q_cn": 71,
+   "a_cn": 756,
+   "urls": 4,
+   "has_think": true,
+   "block": "作者还原与框架（21—55）"
+  },
+  {
+   "turn": 31,
+   "q_cn": 64,
+   "a_cn": 1273,
+   "urls": 0,
+   "has_think": true,
+   "block": "作者还原与框架（21—55）"
+  },
+  {
+   "turn": 32,
+   "q_cn": 44,
+   "a_cn": 940,
+   "urls": 5,
+   "has_think": true,
+   "block": "作者还原与框架（21—55）"
+  },
+  {
+   "turn": 33,
+   "q_cn": 62,
+   "a_cn": 1047,
+   "urls": 0,
+   "has_think": true,
+   "block": "作者还原与框架（21—55）"
+  },
+  {
+   "turn": 34,
+   "q_cn": 74,
+   "a_cn": 988,
+   "urls": 0,
+   "has_think": true,
+   "block": "作者还原与框架（21—55）"
+  },
+  {
+   "turn": 35,
+   "q_cn": 43,
+   "a_cn": 1051,
+   "urls": 0,
+   "has_think": true,
+   "block": "作者还原与框架（21—55）"
+  },
+  {
+   "turn": 36,
+   "q_cn": 37,
+   "a_cn": 899,
+   "urls": 0,
+   "has_think": true,
+   "block": "作者还原与框架（21—55）"
+  },
+  {
+   "turn": 37,
+   "q_cn": 44,
+   "a_cn": 1302,
+   "urls": 7,
+   "has_think": true,
+   "block": "作者还原与框架（21—55）"
+  },
+  {
+   "turn": 38,
+   "q_cn": 69,
+   "a_cn": 937,
+   "urls": 0,
+   "has_think": true,
+   "block": "作者还原与框架（21—55）"
+  },
+  {
+   "turn": 39,
+   "q_cn": 56,
+   "a_cn": 750,
+   "urls": 0,
+   "has_think": true,
+   "block": "作者还原与框架（21—55）"
+  },
+  {
+   "turn": 40,
+   "q_cn": 45,
+   "a_cn": 805,
+   "urls": 0,
+   "has_think": true,
+   "block": "作者还原与框架（21—55）"
+  },
+  {
+   "turn": 41,
+   "q_cn": 23,
+   "a_cn": 770,
+   "urls": 0,
+   "has_think": true,
+   "block": "作者还原与框架（21—55）"
+  },
+  {
+   "turn": 42,
+   "q_cn": 53,
+   "a_cn": 858,
+   "urls": 0,
+   "has_think": true,
+   "block": "作者还原与框架（21—55）"
+  },
+  {
+   "turn": 43,
+   "q_cn": 27,
+   "a_cn": 318,
+   "urls": 0,
+   "has_think": true,
+   "block": "作者还原与框架（21—55）"
+  },
+  {
+   "turn": 44,
+   "q_cn": 18,
+   "a_cn": 279,
+   "urls": 0,
+   "has_think": true,
+   "block": "作者还原与框架（21—55）"
+  },
+  {
+   "turn": 45,
+   "q_cn": 12,
+   "a_cn": 344,
+   "urls": 0,
+   "has_think": true,
+   "block": "作者还原与框架（21—55）"
+  },
+  {
+   "turn": 46,
+   "q_cn": 26,
+   "a_cn": 314,
+   "urls": 0,
+   "has_think": true,
+   "block": "作者还原与框架（21—55）"
+  },
+  {
+   "turn": 47,
+   "q_cn": 186,
+   "a_cn": 1379,
+   "urls": 7,
+   "has_think": true,
+   "block": "作者还原与框架（21—55）"
+  },
+  {
+   "turn": 48,
+   "q_cn": 10,
+   "a_cn": 635,
+   "urls": 0,
+   "has_think": true,
+   "block": "作者还原与框架（21—55）"
+  },
+  {
+   "turn": 49,
+   "q_cn": 89,
+   "a_cn": 1335,
+   "urls": 8,
+   "has_think": true,
+   "block": "作者还原与框架（21—55）"
+  },
+  {
+   "turn": 50,
+   "q_cn": 60,
+   "a_cn": 2126,
+   "urls": 0,
+   "has_think": true,
+   "block": "作者还原与框架（21—55）"
+  },
+  {
+   "turn": 51,
+   "q_cn": 13,
+   "a_cn": 1207,
+   "urls": 4,
+   "has_think": true,
+   "block": "作者还原与框架（21—55）"
+  },
+  {
+   "turn": 52,
+   "q_cn": 21,
+   "a_cn": 1718,
+   "urls": 5,
+   "has_think": true,
+   "block": "作者还原与框架（21—55）"
+  },
+  {
+   "turn": 53,
+   "q_cn": 27,
+   "a_cn": 1241,
+   "urls": 8,
+   "has_think": true,
+   "block": "作者还原与框架（21—55）"
+  },
+  {
+   "turn": 54,
+   "q_cn": 26,
+   "a_cn": 1893,
+   "urls": 0,
+   "has_think": true,
+   "block": "作者还原与框架（21—55）"
+  },
+  {
+   "turn": 55,
+   "q_cn": 34,
+   "a_cn": 2479,
+   "urls": 7,
+   "has_think": true,
+   "block": "作者还原与框架（21—55）"
+  }
+ ]
+}

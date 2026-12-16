@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 410" width="760" height="410" font-family="Microsoft YaHei, PingFang SC, SimHei, sans-serif">
+<rect width="760" height="410" fill="#ffffff"/>
+<defs><marker id="ar" markerWidth="9" markerHeight="9" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 Z" fill="#666666"/></marker></defs>
+<text x="380" y="36" text-anchor="middle" font-size="20" font-weight="bold" fill="#1a1a1a">火候：五条可核描述（本书构造，C）</text>
+<text x="380" y="58" text-anchor="middle" font-size="12" fill="#666666">图 6.1　不是修行的步骤，是五张可问的单</text>
+<rect x="40" y="105" width="124" height="140" rx="8" fill="#ffffff" stroke="#2f6db0" stroke-width="1.4"/>
+<text x="102" y="142" text-anchor="middle" font-size="13" font-weight="bold" fill="#1a1a1a">① 锚点</text>
+<text x="102" y="175" text-anchor="middle" font-size="11" font-weight="normal" fill="#666666">可反复找到的</text>
+<text x="102" y="197" text-anchor="middle" font-size="11" font-weight="normal" fill="#666666">身体读数</text>
+<line x1="165" y1="175" x2="178" y2="175" stroke="#666666" stroke-width="1.6" marker-end="url(#ar)"/>
+<rect x="180" y="105" width="124" height="140" rx="8" fill="#ffffff" stroke="#2f6db0" stroke-width="1.4"/>
+<text x="242" y="142" text-anchor="middle" font-size="13" font-weight="bold" fill="#1a1a1a">② 目标区间</text>
+<text x="242" y="175" text-anchor="middle" font-size="11" font-weight="normal" fill="#666666">还能继续的</text>
+<text x="242" y="197" text-anchor="middle" font-size="11" font-weight="normal" fill="#666666">范围</text>
+<line x1="305" y1="175" x2="318" y2="175" stroke="#666666" stroke-width="1.6" marker-end="url(#ar)"/>
+<rect x="320" y="105" width="124" height="140" rx="8" fill="#ffffff" stroke="#2f6db0" stroke-width="1.4"/>
+<text x="382" y="142" text-anchor="middle" font-size="13" font-weight="bold" fill="#1a1a1a">③ 调节动作</text>
+<text x="382" y="175" text-anchor="middle" font-size="11" font-weight="normal" fill="#666666">松紧／进退</text>
+<text x="382" y="197" text-anchor="middle" font-size="11" font-weight="normal" fill="#666666">抽添</text>
+<line x1="445" y1="175" x2="458" y2="175" stroke="#666666" stroke-width="1.6" marker-end="url(#ar)"/>
+<rect x="460" y="105" width="124" height="140" rx="8" fill="#ffffff" stroke="#ef6c00" stroke-width="1.4"/>
+<text x="522" y="142" text-anchor="middle" font-size="13" font-weight="bold" fill="#1a1a1a">④ 波动</text>
+<text x="522" y="175" text-anchor="middle" font-size="11" font-weight="normal" fill="#666666">强度随</text>
+<text x="522" y="197" text-anchor="middle" font-size="11" font-weight="normal" fill="#666666">时刻变</text>
+<line x1="585" y1="175" x2="598" y2="175" stroke="#666666" stroke-width="1.6" marker-end="url(#ar)"/>
+<rect x="600" y="105" width="124" height="140" rx="8" fill="#ffffff" stroke="#2f6db0" stroke-width="1.4"/>
+<text x="662" y="142" text-anchor="middle" font-size="13" font-weight="bold" fill="#1a1a1a">⑤ 在场成本</text>
+<text x="662" y="175" text-anchor="middle" font-size="11" font-weight="normal" fill="#666666">疲劳与修复</text>
+<text x="662" y="197" text-anchor="middle" font-size="11" font-weight="normal" fill="#666666">（第 1 章）</text>
+<text x="380" y="295" text-anchor="middle" font-size="12" font-weight="normal" fill="#1a1a1a">只有第 ③ 条的动作词能在原文按 A 读；其余四条停在 C（无公共读数）</text>
+<text x="380" y="330" text-anchor="middle" font-size="12" font-weight="normal" fill="#666666">四条空着：锚点一致性、区间定义、时间序列、恢复期记录</text>
+<text x="380" y="370" text-anchor="middle" font-size="12" font-weight="normal" fill="#b8862f">在本层，可核的是“问法”，不是测量结果</text>
+</svg>

@@ -1,0 +1,5 @@
+检索键,检索式,命中总数,入库条数,日期
+Q1_craving_meta,"TITLE:""mindfulness"" AND (TITLE:""craving"") AND (TITLE:""meta-analysis"" OR TITLE:""systematic review"")",3,3,2026-12-16
+Q2_stress_meta,"TITLE:""mindfulness"" AND TITLE:""stress"" AND (TITLE:""meta-analysis"" OR TITLE:""systematic review"")",152,20,2026-12-16
+Q3_mbrp_meta,"TITLE:""Mindfulness-Based Relapse Prevention"" AND (TITLE:""meta-analysis"" OR TITLE:""systematic review"")",2,2,2026-12-16
+Q4_substance_meta,"TITLE:""mindfulness"" AND (TITLE:""substance"" OR TITLE:""addiction"") AND TITLE:""meta-analysis""",4,4,2026-12-16

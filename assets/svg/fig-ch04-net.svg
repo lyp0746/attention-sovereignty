@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 400" width="760" height="400" font-family="Microsoft YaHei, PingFang SC, SimHei, sans-serif">
+<rect width="760" height="400" fill="#ffffff"/>
+<defs><marker id="ar" markerWidth="9" markerHeight="9" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 Z" fill="#666666"/></marker></defs>
+<text x="380" y="36" text-anchor="middle" font-size="20" font-weight="bold" fill="#1a1a1a">“罗”：同一张网的三种读法</text>
+<text x="380" y="58" text-anchor="middle" font-size="12" fill="#666666">图 4.1　只有“网”是共用的意象原型（C）</text>
+<rect x="50" y="90" width="200" height="195" rx="8" fill="#ffffff" stroke="#2f6db0" stroke-width="1.4"/>
+<text x="150" y="125" text-anchor="middle" font-size="17" font-weight="bold" fill="#2f6db0">包罗</text>
+<text x="150" y="160" text-anchor="middle" font-size="12" font-weight="normal" fill="#1a1a1a">把众天收进一个名</text>
+<text x="150" y="200" text-anchor="middle" font-size="11" font-weight="normal" fill="#666666">《度人经四注》</text>
+<text x="150" y="224" text-anchor="middle" font-size="11" font-weight="normal" fill="#666666">《云笈七签》</text>
+<rect x="285" y="90" width="200" height="195" rx="8" fill="#ffffff" stroke="#c62828" stroke-width="1.4"/>
+<text x="385" y="125" text-anchor="middle" font-size="17" font-weight="bold" fill="#c62828">系缚</text>
+<text x="385" y="160" text-anchor="middle" font-size="12" font-weight="normal" fill="#1a1a1a">被网住，要挣脱</text>
+<text x="385" y="200" text-anchor="middle" font-size="11" font-weight="normal" fill="#666666">“摩羅”词次 3,353</text>
+<rect x="520" y="90" width="200" height="195" rx="8" fill="#ffffff" stroke="#8e5a9c" stroke-width="1.4"/>
+<text x="620" y="125" text-anchor="middle" font-size="17" font-weight="bold" fill="#8e5a9c">互摄</text>
+<text x="620" y="160" text-anchor="middle" font-size="12" font-weight="normal" fill="#1a1a1a">珠珠相映，无中心</text>
+<text x="620" y="200" text-anchor="middle" font-size="11" font-weight="normal" fill="#666666">“因陀羅網”词次 403</text>
+<text x="380" y="330" text-anchor="middle" font-size="13" font-weight="normal" fill="#1a1a1a">字源同源：不成立　　词面共用：成立（只证词面）　　同源说：让出</text>
+<text x="380" y="360" text-anchor="middle" font-size="12" font-weight="normal" fill="#666666">共用一个“羅”字 ≠ 来自同一个来源（第 4 章）</text>
+</svg>

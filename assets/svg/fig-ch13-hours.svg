@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 420" width="760" height="420" font-family="Microsoft YaHei, PingFang SC, SimHei, sans-serif">
+<rect width="760" height="420" fill="#ffffff"/>
+<defs><marker id="ar" markerWidth="9" markerHeight="9" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 Z" fill="#666666"/></marker></defs>
+<text x="380" y="36" text-anchor="middle" font-size="20" font-weight="bold" fill="#1a1a1a">《本笃会规》的一天：七次日课与读经时段</text>
+<text x="380" y="58" text-anchor="middle" font-size="12" fill="#666666">图 13.1　第 16、47、48 章；1892 年英译本（A）</text>
+<rect x="45" y="88" width="82" height="40" rx="5" fill="#ffffff" stroke="#2f6db0" stroke-width="1.2"/>
+<text x="86" y="113" text-anchor="middle" font-size="11" font-weight="normal" fill="#1a1a1a">晨祷</text>
+<rect x="141" y="88" width="82" height="40" rx="5" fill="#ffffff" stroke="#2f6db0" stroke-width="1.2"/>
+<text x="182" y="113" text-anchor="middle" font-size="11" font-weight="normal" fill="#1a1a1a">第一时</text>
+<rect x="237" y="88" width="82" height="40" rx="5" fill="#ffffff" stroke="#2f6db0" stroke-width="1.2"/>
+<text x="278" y="113" text-anchor="middle" font-size="11" font-weight="normal" fill="#1a1a1a">第三时</text>
+<rect x="333" y="88" width="82" height="40" rx="5" fill="#ffffff" stroke="#2f6db0" stroke-width="1.2"/>
+<text x="374" y="113" text-anchor="middle" font-size="11" font-weight="normal" fill="#1a1a1a">第六时</text>
+<rect x="429" y="88" width="82" height="40" rx="5" fill="#ffffff" stroke="#2f6db0" stroke-width="1.2"/>
+<text x="470" y="113" text-anchor="middle" font-size="11" font-weight="normal" fill="#1a1a1a">第九时</text>
+<rect x="525" y="88" width="82" height="40" rx="5" fill="#ffffff" stroke="#2f6db0" stroke-width="1.2"/>
+<text x="566" y="113" text-anchor="middle" font-size="11" font-weight="normal" fill="#1a1a1a">晚祷</text>
+<rect x="621" y="88" width="82" height="40" rx="5" fill="#ffffff" stroke="#2f6db0" stroke-width="1.2"/>
+<text x="662" y="113" text-anchor="middle" font-size="11" font-weight="normal" fill="#1a1a1a">夜祷</text>
+<text x="380" y="156" text-anchor="middle" font-size="12" font-weight="normal" fill="#666666">每日七次日课（第 16 章）；报时由院长（第 47 章）</text>
+<rect x="55" y="115" width="650" height="58" rx="6" fill="#ffffff" stroke="#2e7d32" stroke-width="1.2"/>
+<text x="180" y="139" text-anchor="middle" font-size="12" font-weight="bold" fill="#2e7d32">夏（复活节—十月朔）</text>
+<text x="180" y="159" text-anchor="middle" font-size="11" font-weight="normal" fill="#666666">第一至第四时劳动；第四至约第六时读经</text>
+<rect x="455" y="129" width="225" height="28" rx="4" fill="#f5f7fa" stroke="#2e7d32" stroke-width="1.0"/>
+<text x="567" y="147" text-anchor="middle" font-size="10" font-weight="normal" fill="#666666">“时”为原文单位；原文不给分钟</text>
+<rect x="55" y="215" width="650" height="58" rx="6" fill="#ffffff" stroke="#2f6db0" stroke-width="1.2"/>
+<text x="180" y="239" text-anchor="middle" font-size="12" font-weight="bold" fill="#2f6db0">冬（十月朔—四旬期）</text>
+<text x="180" y="259" text-anchor="middle" font-size="11" font-weight="normal" fill="#666666">可读经至第二时</text>
+<rect x="455" y="229" width="225" height="28" rx="4" fill="#f5f7fa" stroke="#2f6db0" stroke-width="1.0"/>
+<text x="567" y="247" text-anchor="middle" font-size="10" font-weight="normal" fill="#666666">“时”为原文单位；原文不给分钟</text>
+<rect x="55" y="315" width="650" height="58" rx="6" fill="#ffffff" stroke="#ef6c00" stroke-width="1.2"/>
+<text x="180" y="339" text-anchor="middle" font-size="12" font-weight="bold" fill="#ef6c00">四旬期</text>
+<text x="180" y="359" text-anchor="middle" font-size="11" font-weight="normal" fill="#666666">破晓至第三时读经</text>
+<rect x="455" y="329" width="225" height="28" rx="4" fill="#f5f7fa" stroke="#ef6c00" stroke-width="1.0"/>
+<text x="567" y="347" text-anchor="middle" font-size="10" font-weight="normal" fill="#666666">“时”为原文单位；原文不给分钟</text>
+<text x="380" y="400" text-anchor="middle" font-size="11" font-weight="normal" fill="#b8862f">“约两小时”是后世时段换算〔B〕；每日分钟数本书无读数（未取到）</text>
+</svg>

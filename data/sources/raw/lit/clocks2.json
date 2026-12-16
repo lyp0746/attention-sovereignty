@@ -1,0 +1,30 @@
+{
+ "fetched": "2026-12-16",
+ "records": {
+  "SRT2015": {
+   "doi": "10.3389/fnhum.2015.00131",
+   "title": "Factors influencing the latency of simple reaction time",
+   "year": 2015,
+   "abstract": "Simple reaction time (SRT), the minimal time needed to respond to a stimulus, is a basic measure of processing speed. SRTs were first measured by Francis Galton in the 19th century, who reported visual SRT latencies below 190 ms in young subjects. However, recent large-scale studies have reported substantially increased SRT latencies that differ markedly in different laboratories, in part due to timing delays introduced by the computer hardware and software used for SRT measurement. We developed a calibrated and temporally precise SRT test to analyze the factors that influence SRT latencies in a paradigm where visual stimuli were presented to the left or right hemifield at varying stimulus onset asynchronies (SOAs). Experiment 1 examined a community sample of 1469 subjects ranging in age from 18 to 65. Mean SRT latencies were short (231, 213 ms when corrected for hardware delays) and increased significantly with age (0.55 ms/year), but were unaffected by sex or education. As in previous studies, SRTs were prolonged at shorter SOAs and were slightly faster for stimuli presented in the visual field contralateral to the responding hand. Stimulus detection time (SDT) was estimated by subtracting movement initiation time, measured in a speeded finger tapping test, from SRTs. SDT latencies averaged 131 ms and were unaffected by age. Experiment 2 tested 189 subjects ranging in age from 18 to 82 years in a different laboratory using a larger range of SOAs. Both SRTs and SDTs were slightly prolonged (by 7 ms). SRT latencies increased with age while SDT latencies remained stable. Precise computer-based measurements of SRT latencies show that processing speed is as fast in contemporary populations as in the Victorian era, and that age-related increases in SRT latencies are due primarily to slowed motor output.",
+   "note": "简单反应时下界：Galton 19 世纪报视觉 SRT <190 ms（青年）；现代研究报告数值更高，受硬件计时延迟影响",
+   "grade": "B（摘要照录）"
+  },
+  "ReadingRate2019": {
+   "doi": "10.1016/j.jml.2019.104047",
+   "title": "How many words do we read per minute? A review and meta-analysis of reading rate",
+   "year": 2019,
+   "secondary_source": "PMC13319791 (10.1177/20451253261456385)",
+   "quote": "Silent reading time, at an average rate of 238 words per minute, ranged from 7.",
+   "note": "常引值：默读约 238 词/分；原文摘要未取到，经 PMC 全文二次引用照录",
+   "grade": "B（二次引用；原文待核）"
+  },
+  "Andrews2015": {
+   "doi": "10.1371/journal.pone.0139004",
+   "title": "Beyond Self-Report: Tools to Compare Estimated and Real-World Smartphone Use",
+   "year": 2015,
+   "abstract": "Psychologists typically rely on self-report data when quantifying mobile phone usage, despite little evidence of its validity. In this paper we explore the accuracy of using self-reported estimates when compared with actual smartphone use. We also include source code to process and visualise these data. We compared 23 participants' actual smartphone use over a two-week period with self-reported estimates and the Mobile Phone Problem Use Scale. Our results indicate that estimated time spent using a smartphone may be an adequate measure of use, unless a greater resolution of data are required. Estimates concerning the number of times an individual used their phone across a typical day did not correlate with actual smartphone use. Neither estimated duration nor number of uses correlated with the Mobile Phone Problem Use Scale. We conclude that estimated smartphone use should be interpreted with caution in psychological research.",
+   "note": "23 人两周：自报手机使用时长可作粗略测量，但自报“每天次数”与实际不相关",
+   "grade": "B（摘要照录）"
+  }
+ }
+}

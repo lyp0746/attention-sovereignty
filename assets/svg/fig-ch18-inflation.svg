@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 390" width="760" height="390" font-family="Microsoft YaHei, PingFang SC, SimHei, sans-serif">
+<rect width="760" height="390" fill="#ffffff"/>
+<defs><marker id="ar" markerWidth="9" markerHeight="9" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 Z" fill="#666666"/></marker></defs>
+<text x="380" y="36" text-anchor="middle" font-size="20" font-weight="bold" fill="#1a1a1a">表象可增发，承受不可增发</text>
+<text x="380" y="58" text-anchor="middle" font-size="12" fill="#666666">图 18.1　“注意力通胀”只能作条件句（C）</text>
+<rect x="70" y="95" width="280" height="145" rx="8" fill="#ffffff" stroke="#ef6c00" stroke-width="1.4"/>
+<text x="210" y="127" text-anchor="middle" font-size="14" font-weight="bold" fill="#ef6c00">可增发的表象</text>
+<text x="210" y="164" text-anchor="middle" font-size="11" font-weight="normal" fill="#666666">曝光 · 条数 · 时长 · 内容量</text>
+<text x="210" y="189" text-anchor="middle" font-size="11" font-weight="normal" fill="#666666">单位成本趋零（未核）</text>
+<text x="210" y="214" text-anchor="middle" font-size="11" font-weight="normal" fill="#666666">账上有栏目</text>
+<rect x="410" y="95" width="280" height="145" rx="8" fill="#ffffff" stroke="#2f6db0" stroke-width="1.4"/>
+<text x="550" y="127" text-anchor="middle" font-size="14" font-weight="bold" fill="#2f6db0">不可增发的承受</text>
+<text x="550" y="164" text-anchor="middle" font-size="11" font-weight="normal" fill="#666666">上界 · 疲劳 · 修复</text>
+<text x="550" y="189" text-anchor="middle" font-size="11" font-weight="normal" fill="#666666">一天就那么多</text>
+<text x="550" y="214" text-anchor="middle" font-size="11" font-weight="normal" fill="#666666">账上没有栏目</text>
+<line x1="352" y1="168" x2="408" y2="168" stroke="#b8862f" stroke-width="1.6" marker-end="url(#ar)"/>
+<text x="380" y="285" text-anchor="middle" font-size="12" font-weight="normal" fill="#1a1a1a">若表象无限增发而承受不增：表象／承受比值上升（通胀，C）</text>
+<text x="380" y="315" text-anchor="middle" font-size="11" font-weight="normal" fill="#b8862f">要算它需要两列配对读数：本轮未取到；F4 挂账、未核读</text>
+<text x="380" y="345" text-anchor="middle" font-size="11" font-weight="normal" fill="#666666">别把 238 词／分或 63.5 条／日折成“通胀率”</text>
+</svg>

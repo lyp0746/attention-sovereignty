@@ -1,0 +1,159 @@
+{
+ "fetched": "2026-12-16",
+ "queries": {
+  "attention_merchants": "The Attention Merchants Tim Wu",
+  "suspensions_of_perception": "Suspensions of Perception Crary",
+  "attention_distraction_duttlinger": "Attention and Distraction in Modern German Literature Duttlinger",
+  "scenes_of_attention": "Scenes of Attention Essays on Mind Time and the Senses"
+ },
+ "records": {
+  "attention_merchants": [
+   {
+    "title": "The Attention Merchants by Tim Wu Social Science",
+    "year": 2017,
+    "doi": null,
+    "type": "article",
+    "venue": null
+   },
+   {
+    "title": "Tim Wu, The Attention Merchants: The Epic Scramble to Get Inside our Heads",
+    "year": 2017,
+    "doi": null,
+    "type": "book-review",
+    "venue": "International journal of communication"
+   },
+   {
+    "title": "WU Tim, The Attention Merchants. The Epic Scramble to Get Inside Our Heads , New York : Alfred A. Knopf, octobre 2016, 416 p.",
+    "year": 2017,
+    "doi": "https://doi.org/10.3917/futur.421.0111c",
+    "type": "book-review",
+    "venue": "Futuribles"
+   },
+   {
+    "title": "The Attention Merchants by Tim Wu; Chaos Monkeys: Inside the Silicon Valley Money Machine by Antonio García Martínez; Move Fast and Break Things by Jonathan Taplin",
+    "year": 2017,
+    "doi": null,
+    "type": "book-review",
+    "venue": "London review of books"
+   },
+   {
+    "title": "The Attention Merchants and Consumer Protection",
+    "year": 2014,
+    "doi": null,
+    "type": "article",
+    "venue": "EngagedScholarship @ Cleveland State University (Cleveland State University)"
+   }
+  ],
+  "suspensions_of_perception": [
+   {
+    "title": "Jonathan Crary, Suspensions of Perception: Attention, Spectacle and Modern Culture",
+    "year": 2007,
+    "doi": "https://doi.org/10.4000/1895.4197",
+    "type": "article",
+    "venue": "1895"
+   },
+   {
+    "title": "Suspensions of Perception: Attention, Spectacle, and Modern Culture. Jonathan Crary",
+    "year": 2001,
+    "doi": "https://doi.org/10.1086/393858",
+    "type": "book-review",
+    "venue": "The Quarterly Review of Biology"
+   },
+   {
+    "title": "Suspensions of Perception: Attention, Spectacle, and Modern Culture. Jonathan Crary",
+    "year": 2001,
+    "doi": "https://doi.org/10.1086/385128",
+    "type": "book-review",
+    "venue": "Isis"
+   },
+   {
+    "title": "Jonathan Crary: Suspensions of Perception: Attention, Spectacle and Modern Culture",
+    "year": 2001,
+    "doi": "https://doi.org/10.17192/ep2001.4.2369",
+    "type": "article",
+    "venue": "Medienwissenschaft"
+   },
+   {
+    "title": "Jonathan Crary. Suspensions of Perception: Attention, Spectacle, and Modem Culture. (An October Book.) Cambridge, Mass.: MIT Press. 1999. Pp. x, 397. $39.95",
+    "year": 2000,
+    "doi": "https://doi.org/10.1086/ahr/105.5.1697",
+    "type": "book-review",
+    "venue": "The American Historical Review"
+   }
+  ],
+  "attention_distraction_duttlinger": [
+   {
+    "title": "Carolin Duttlinger. Attention and Distraction in Modern German Literature, Thought, and Culture",
+    "year": 2025,
+    "doi": "https://doi.org/10.3138/seminar.61.2.rev005",
+    "type": "book-review",
+    "venue": "Seminar A Journal of Germanic Studies"
+   },
+   {
+    "title": "Attention and Distraction in Modern German Literature, Thought, and Culture by Carolin Duttlinger (review)",
+    "year": 2023,
+    "doi": "https://doi.org/10.1353/mlr.2023.a907873",
+    "type": "article",
+    "venue": "The Modern Language Review"
+   },
+   {
+    "title": "Attention and Distraction in Modern German Literature, Thought, and Culture by Carolin Duttlinger (review)",
+    "year": 2023,
+    "doi": "https://doi.org/10.1353/aus.2023.a919437",
+    "type": "book-review",
+    "venue": "Austrian Studies"
+   },
+   {
+    "title": "Attention and Distraction in Modern German Literature, Thought, and Culture.By Carolin Duttlinger. Oxford University Press, 2022. 464 pages + 25 images. $125.00 hardcover, $114.99 eBook.",
+    "year": 2024,
+    "doi": "https://doi.org/10.3368/m.116.3.506",
+    "type": "book-review",
+    "venue": "Monatshefte"
+   },
+   {
+    "title": "Caroline Duttlinger. Attention & Distraction in Modern German Literature, Thought, & Culture. Oxford: Oxford University Press, 2022. 437 pp., $115. ISBN 978-0-19-285630-2",
+    "year": 2023,
+    "doi": "https://doi.org/10.1080/00168890.2023.2240111",
+    "type": "book-review",
+    "venue": "The Germanic Review Literature Culture Theory"
+   }
+  ],
+  "scenes_of_attention": [
+   {
+    "title": "Scenes of Attention: Essays on Mind, Time, and the Senses",
+    "year": 2023,
+    "doi": "https://doi.org/10.7312/burn21118",
+    "type": "book",
+    "venue": "Columbia University Press eBooks"
+   },
+   {
+    "title": "Scenes of Attention: Essays on Mind, Time, and the Senses",
+    "year": 2026,
+    "doi": "https://doi.org/10.1215/03335372-12188781",
+    "type": "article",
+    "venue": "Poetics Today"
+   },
+   {
+    "title": "Seeing Through Attention",
+    "year": 2025,
+    "doi": "https://doi.org/10.1093/alh/ajae131",
+    "type": "article",
+    "venue": "American Literary History"
+   },
+   {
+    "title": "Senses of place: architectural design for the multisensory mind",
+    "year": 2020,
+    "doi": "https://doi.org/10.1186/s41235-020-00243-4",
+    "type": "review",
+    "venue": "Cognitive Research Principles and Implications"
+   },
+   {
+    "title": "In the Realm of the Senses: An Introduction",
+    "year": 2011,
+    "doi": "https://doi.org/10.1086/ahr.116.2.307",
+    "type": "article",
+    "venue": "The American Historical Review"
+   }
+  ]
+ }
+}

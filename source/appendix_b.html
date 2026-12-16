@@ -1,0 +1,61 @@
+<h2 class="chapter">附录 B　数据与复现</h2>
+
+<p>这一件只做三件事：把数据从哪里来说清（快照、原始目录、抓取脚本），把每一张表管什么列清，再把“怎么重算一遍”写出来。它不新增论断，也不新增数字；所有数字照 <code>data/sources/*.csv</code> 与 <code>docs/SOURCES-VERIFIED.md</code> 的原表照录。</p>
+
+<h3 id="secB-1">B.1　数据源与快照</h3>
+
+<p>本书的起稿素材是一份对话记录的导出快照：<code>data/raw/罗字上古本义_快照2026-12-16.md</code>，导出时间为 <b>2026-12-16 21:11</b>，含五十五轮问答、约 63,254 汉字、一百七十八条网络引源。这份快照只读，未改一字；其中的网络链接只作线索，不进正文与脚注。</p>
+
+<p>核对材料分四轮抓取（2026-12-16），原始快照落在 <code>data/sources/raw/</code>：维基文库（《尔雅》《说文》《周易》《庄子》《吕氏春秋》《楚辞》《史记》《度人经四注》《抱朴子》《悟真篇》《钟吕传道集》《规中指南》《山海经》，以及《本笃会规》1892 年 Henderson 英译本渲染稿）；Kanripo 汉籍（《云笈七签》《吕帝诗集》《修真十书上清集》《阴真君还丹歌注》《抱朴子内篇》《悟真篇》注）；CBETA 检索（摩羅、因陀羅網、灌頂等词次）；OpenAlex／Crossref／EuropePMC（文献元数据与 F1 摘要级记录）；维基百科词条六条；OWID 两序列（印刷书、手抄本产量）；以及网页快照（段注转录、NN/g 响应时、叶玉英文）。</p>
+
+<p>抓取与整理脚本都在 <code>analysis/</code>：<code>fetch_sources.py</code>、<code>fetch_sources2.py</code>、<code>fetch_sources3.py</code>、<code>fetch_sources4.py</code>（四轮抓取，需联网）；<code>build_tables.py</code>（把原始快照整理成表）；<code>source_stats.py</code>（起稿素材的统计，输出到 <code>data/derived/</code>）。快照日与核对日均为 <b>2026-12-16</b>；正文中凡“当前”“最近”，按 2026 年 12 月截止。</p>
+
+<h3 id="secB-2">B.2　表与读数索引</h3>
+
+<p>表都在 <code>data/sources/</code>。下面这一张只列“文件—内容—条数—用在哪”，条数照现表，等级见各章正文与表注；它不是一张新的数据表，是一份索引。</p>
+
+<table class="nat">
+<caption class="cap"><b>表 B.1　数据表索引（条数照现表）</b></caption>
+<thead><tr><th class="l">文件</th><th class="l">内容</th><th class="l">条数</th><th class="l">用在哪</th></tr></thead><tbody>
+<tr><td class="l"><code>quotes.csv</code></td><td class="l">古籍引文与出处（维基文库原文）</td><td class="l">15 条，15/15 命中原文</td><td class="l">第 2—4 章</td></tr>
+<tr><td class="l"><code>quotes_benedict.csv</code></td><td class="l">《本笃会规》1892 年英译本原文</td><td class="l">3 条</td><td class="l">第 13 章</td></tr>
+<tr><td class="l"><code>quotes_daozang.csv</code></td><td class="l">道书 Kanripo 原文（含 1 条未命中）</td><td class="l">5 行（4 命中／1 未命中）</td><td class="l">第 4、5 章</td></tr>
+<tr><td class="l"><code>quotes_duanzhu.csv</code></td><td class="l">段玉裁《说文解字注》转录（汉典、复旦）</td><td class="l">2 条</td><td class="l">第 3 章</td></tr>
+<tr><td class="l"><code>quotes_neidan_mizong.csv</code></td><td class="l">内丹×密宗词面对照</td><td class="l">6 行</td><td class="l">第 6、10、11 章</td></tr>
+<tr><td class="l"><code>cbeta.csv</code></td><td class="l">CBETA 词次（摩羅／因陀羅網／灌頂）</td><td class="l">3 词×前 3 条命中</td><td class="l">第 4、11 章</td></tr>
+<tr><td class="l"><code>literature.csv</code></td><td class="l">注意力史文献（元数据已核，正文待读）</td><td class="l">6 条</td><td class="l">第 14—20 章</td></tr>
+<tr><td class="l"><code>clocks.csv</code></td><td class="l">平台与中断研究（OpenAlex 摘要照录）</td><td class="l">5 条</td><td class="l">第 16、22 章</td></tr>
+<tr><td class="l"><code>clocks2.csv</code></td><td class="l">阅读速度、反应时、自报可靠性</td><td class="l">3 条</td><td class="l">第 14、16 章</td></tr>
+<tr><td class="l"><code>response_limits.csv</code></td><td class="l">响应时阈值 0.1／1／10 秒（NN/g）</td><td class="l">3 条</td><td class="l">第 16 章</td></tr>
+<tr><td class="l"><code>print_production.csv</code></td><td class="l">OWID 两序列（印刷书、手抄本产量）</td><td class="l">27 行</td><td class="l">第 14 章</td></tr>
+<tr><td class="l"><code>f1_records.csv</code></td><td class="l">F1 实证记录（EuropePMC 摘要级）</td><td class="l">9 条</td><td class="l">第 12、21 章</td></tr>
+<tr><td class="l"><code>f1_search_log.csv</code></td><td class="l">F1 检索式与命中数</td><td class="l">4 式</td><td class="l">第 12、20 章</td></tr>
+<tr><td class="l"><code>wiki_notes.csv</code></td><td class="l">维基词条摘录（含帛书离卦待核条）</td><td class="l">6 条</td><td class="l">第 4、15 章</td></tr>
+</tbody></table>
+<div class="datasrc">说明：本表只作索引；每一行的等级、命中状态与限度见各章正文。以 <code>status</code>／<code>等级</code> 栏为准：A 为原文命中或元数据已核，B 为摘要级或维基条目（待核），C 为未核或构造。逐条核查状态记在 <code>docs/SOURCES-VERIFIED.md</code>。</div>
+
+<h3 id="secB-3">B.3　复算命令</h3>
+
+<p>在仓库根目录 <code>D:/0_Article/attention-sovereignty</code> 下依次运行；前三条要联网（抓取原始快照），后两条只读本地文件：</p>
+
+<ul>
+<li><code>python analysis/fetch_sources.py</code>（第一轮：维基文库、CBETA、Crossref／OpenAlex、EuropePMC）</li>
+<li><code>python analysis/fetch_sources2.py</code>（第二轮：Kanripo、维基词条、本笃会规、平台研究、F1 固定检索）</li>
+<li><code>python analysis/fetch_sources3.py</code>（第三轮：阅读速度与反应时、内丹×密宗词面）</li>
+<li><code>python analysis/fetch_sources4.py</code>（第四轮：段注、响应时阈值、印刷产量）</li>
+<li><code>python analysis/build_tables.py</code>（把 raw 快照整理成 <code>data/sources/*.csv</code>）</li>
+<li><code>python analysis/source_stats.py</code>（起稿素材统计 → <code>data/derived/</code>）</li>
+<li><code>python build_book.py</code>（成品 HTML → <code>output/</code>）</li>
+<li><code>python analysis/audit.py</code>（结构校对 → <code>校对清单.md</code>）</li>
+<li><code>cd D:/0_Article &amp;&amp; python _series/lint/lint.py</code>（全库校阅 → <code>_series/lint/REPORT.md</code>）</li>
+</ul>
+
+<p>这些命令只写 <code>data/sources/</code>（抓取与整理）、<code>data/derived/</code>（统计）、<code>output/</code>（成品）与校阅账，<b>不改正文</b>。<code>data/raw/</code> 是起稿素材快照，四条 fetch 脚本不覆盖它。若抓取被网络拒绝（例如 BLS 时间使用调查表返回 403），脚本会照实记“未取到”，正文与附录也照实写“未取到”，不写成“没有”。</p>
+
+<h3 id="secB-4">B.4　图件索引</h3>
+
+<p>全书共 18 幅矢量插图，均由 <code>analysis/make_figures.py</code> 生成，存放在 <code>assets/svg/fig-*.svg</code>；图只作定性示意或照录既有读数，每幅图注写明“示意／构造”或数据来源。清单（章—图号—文件）：</p>
+
+<p>第 1 章 图 1.1（fig-ch01-budget）｜第 4 章 图 4.1（fig-ch04-net）｜第 5 章 图 5.1（fig-ch05-three-cols）｜第 6 章 图 6.1（fig-ch06-five）｜第 7 章 图 7.1（fig-ch07-trade）｜第 9 章 图 9.1（fig-ch09-loop）｜第 12 章 图 12.1（fig-ch12-threshold）｜第 13 章 图 13.1（fig-ch13-hours）｜第 14 章 图 14.1（fig-ch14-print）｜第 16 章 图 16.1（fig-ch16-scales）｜第 17 章 图 17.1（fig-ch17-ledgers）｜第 18 章 图 18.1（fig-ch18-inflation）｜第 21 章 图 21.1（fig-ch21-asymmetry）｜第 22 章 图 22.1（fig-ch22-threeq）｜第 23 章 图 23.1（fig-ch23-f3f4）｜第 24 章 图 24.1（fig-ch24-truth）｜第 25 章 图 25.1（fig-ch25-order）｜第 26 章 图 26.1（fig-ch26-map）。</p>
+
+<p class="datasrc">复算：<code>python analysis/make_figures.py</code>（输出 18 幅 SVG）；印刷版与网页版内联 SVG，EPUB 位图化为 PNG（构建管线见 _series/BUILD.md §3）。</p>

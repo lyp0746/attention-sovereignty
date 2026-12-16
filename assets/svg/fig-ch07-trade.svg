@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 400" width="760" height="400" font-family="Microsoft YaHei, PingFang SC, SimHei, sans-serif">
+<rect width="760" height="400" fill="#ffffff"/>
+<defs><marker id="ar" markerWidth="9" markerHeight="9" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 Z" fill="#666666"/></marker></defs>
+<text x="380" y="36" text-anchor="middle" font-size="20" font-weight="bold" fill="#1a1a1a">忍耐换控制：一笔两个方向的交易</text>
+<text x="380" y="58" text-anchor="middle" font-size="12" fill="#666666">图 7.1　构造（C）；作者经验，不可外推</text>
+<rect x="55" y="95" width="220" height="200" rx="8" fill="#ffffff" stroke="#2e7d32" stroke-width="1.4"/>
+<text x="165" y="127" text-anchor="middle" font-size="16" font-weight="bold" fill="#2e7d32">得到</text>
+<text x="165" y="170" text-anchor="middle" font-size="12" font-weight="normal" fill="#1a1a1a">可控（抽筋→自如）</text>
+<text x="165" y="204" text-anchor="middle" font-size="12" font-weight="normal" fill="#1a1a1a">耐受（对痛）</text>
+<text x="165" y="238" text-anchor="middle" font-size="12" font-weight="normal" fill="#1a1a1a">（或有）时间</text>
+<rect x="485" y="95" width="220" height="200" rx="8" fill="#ffffff" stroke="#c62828" stroke-width="1.4"/>
+<text x="595" y="127" text-anchor="middle" font-size="16" font-weight="bold" fill="#c62828">付出／让出</text>
+<text x="595" y="166" text-anchor="middle" font-size="12" font-weight="normal" fill="#1a1a1a">无痛</text>
+<text x="595" y="197" text-anchor="middle" font-size="12" font-weight="normal" fill="#1a1a1a">可及性</text>
+<text x="595" y="228" text-anchor="middle" font-size="12" font-weight="normal" fill="#1a1a1a">修复资源（药、师、时间）</text>
+<text x="595" y="259" text-anchor="middle" font-size="12" font-weight="normal" fill="#1a1a1a">安全余量（易受伤）</text>
+<rect x="300" y="150" width="160" height="80" rx="8" fill="#fff8e7" stroke="#b8862f" stroke-width="1.5"/>
+<text x="380" y="182" text-anchor="middle" font-size="13" font-weight="bold" fill="#1a1a1a">痛不是副产品</text>
+<text x="380" y="210" text-anchor="middle" font-size="13" font-weight="bold" fill="#1a1a1a">是支付手段</text>
+<line x1="300" y1="190" x2="280" y2="190" stroke="#b8862f" stroke-width="1.6" marker-end="url(#ar)"/>
+<line x1="460" y1="190" x2="480" y2="190" stroke="#b8862f" stroke-width="1.6" marker-end="url(#ar)"/>
+<text x="380" y="325" text-anchor="middle" font-size="12" font-weight="normal" fill="#666666">「我其实也不会，我只是不怕痛。」（提问 45，C）</text>
+<text x="380" y="357" text-anchor="middle" font-size="12" font-weight="normal" fill="#666666">耐受是支付手段，不是技艺的证明（第 7 章反例二）</text>
+</svg>

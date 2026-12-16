@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 420" width="760" height="420" font-family="Microsoft YaHei, PingFang SC, SimHei, sans-serif">
+<rect width="760" height="420" fill="#ffffff"/>
+<defs><marker id="ar" markerWidth="9" markerHeight="9" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 Z" fill="#666666"/></marker></defs>
+<text x="380" y="36" text-anchor="middle" font-size="20" font-weight="bold" fill="#1a1a1a">对象、手段、钟：外丹与火候文本三栏</text>
+<text x="380" y="58" text-anchor="middle" font-size="12" fill="#666666">图 5.1　表 5.2 的图示（定性示意／构造，C）</text>
+<text x="135" y="88" text-anchor="middle" font-size="12" font-weight="normal" fill="#666666">文本</text>
+<text x="315" y="88" text-anchor="middle" font-size="12" font-weight="normal" fill="#666666">最后被改变的（对象）</text>
+<text x="480" y="88" text-anchor="middle" font-size="12" font-weight="normal" fill="#666666">手段</text>
+<text x="640" y="88" text-anchor="middle" font-size="12" font-weight="normal" fill="#666666">钟</text>
+<rect x="45" y="102" width="670" height="50" rx="6" fill="#ffffff" stroke="#2f6db0" stroke-width="1.2"/>
+<text x="135" y="132" text-anchor="middle" font-size="12" font-weight="normal" fill="#1a1a1a">《抱朴子》金丹</text>
+<text x="315" y="132" text-anchor="middle" font-size="12" font-weight="normal" fill="#1a1a1a">身（鍊人身體）</text>
+<text x="480" y="132" text-anchor="middle" font-size="12" font-weight="normal" fill="#1a1a1a">炉与药</text>
+<text x="640" y="132" text-anchor="middle" font-size="12" font-weight="normal" fill="#1a1a1a">火之愈久（有刻度）</text>
+<rect x="45" y="168" width="670" height="50" rx="6" fill="#ffffff" stroke="#2e7d32" stroke-width="1.2"/>
+<text x="135" y="198" text-anchor="middle" font-size="12" font-weight="normal" fill="#1a1a1a">《悟真篇》</text>
+<text x="315" y="198" text-anchor="middle" font-size="12" font-weight="normal" fill="#1a1a1a">火候与温养</text>
+<text x="480" y="198" text-anchor="middle" font-size="12" font-weight="normal" fill="#1a1a1a">人须知</text>
+<text x="640" y="198" text-anchor="middle" font-size="12" font-weight="normal" fill="#1a1a1a">未给刻度</text>
+<rect x="45" y="234" width="670" height="50" rx="6" fill="#ffffff" stroke="#2e7d32" stroke-width="1.2"/>
+<text x="135" y="264" text-anchor="middle" font-size="12" font-weight="normal" fill="#1a1a1a">《钟吕传道集》</text>
+<text x="315" y="264" text-anchor="middle" font-size="12" font-weight="normal" fill="#1a1a1a">药材与火候</text>
+<text x="480" y="264" text-anchor="middle" font-size="12" font-weight="normal" fill="#1a1a1a">人须兼备</text>
+<text x="640" y="264" text-anchor="middle" font-size="12" font-weight="normal" fill="#1a1a1a">未给刻度</text>
+<rect x="45" y="300" width="670" height="50" rx="6" fill="#ffffff" stroke="#ef6c00" stroke-width="1.2"/>
+<text x="135" y="330" text-anchor="middle" font-size="12" font-weight="normal" fill="#1a1a1a">《规中指南》</text>
+<text x="315" y="330" text-anchor="middle" font-size="12" font-weight="normal" fill="#1a1a1a">采药、炼火</text>
+<text x="480" y="330" text-anchor="middle" font-size="12" font-weight="normal" fill="#1a1a1a">知者少</text>
+<text x="640" y="330" text-anchor="middle" font-size="12" font-weight="normal" fill="#1a1a1a">未给刻度</text>
+<text x="380" y="400" text-anchor="middle" font-size="12" font-weight="normal" fill="#666666">对象栏没有换行；换的是手段，缺的是钟（第 5、6 章）</text>
+</svg>

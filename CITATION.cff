@@ -1,0 +1,41 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below. 若使用本作，请按下述格式引用。"
+type: book
+title: "注意力的主权：从火候到算法——注意力体制的三层漂移 / The Sovereignty of Attention: From Fire-Timing to Algorithms — Three Layers of Attention Regimes"
+abstract: >-
+  本书用“看见、记住、跟上、选择、讲述、临界”六个提问，重读注意力史：把它拆成身体技术层（内丹的火候与耐受、瑜伽的次第、正念的脱敏）、宗教编码层（大罗与摩罗、精气神、因陀罗网）与政治经济层（修道院日课、印刷阅读、注意力商人、平台算法、AI 的注意力通胀）三层；三层互相殖民，彼此争夺同一份有限预算。每章以一个人物或争议开场，以一句“它让出了什么”收束。本书是科普专著，不提供医疗或修行建议，不评价具体功法与疗法；所有结论标注 A/B/C 证据等级，结论强度不超过证据强度。状态：全稿成稿（2026-12-16）；未核与未取到照实留在正文与附录。
+authors:
+  - family-names: "李"
+    given-names: "毅芃"
+    alias: "Li Yipeng"
+    email: "1610369302@qq.com"
+    affiliation: "独立研究者 / Independent Researcher"
+date-released: "2026-12-16"
+version: "2026-12-16"
+license: CC-BY-4.0
+repository-code: "https://github.com/lyp0746/attention-sovereignty"
+keywords:
+  - "注意力"
+  - "注意力体制"
+  - "三层"
+  - "火候"
+  - "内丹"
+  - "大罗"
+  - "摩罗"
+  - "因陀罗网"
+  - "正念"
+  - "注意力经济"
+  - "六个核心"
+  - "科普"
+  - "真善美"
+  - "人文关怀"
+  - "语言：中文（含英文摘要）"
+  - "Language: Chinese (with English abstract)"
+identifiers:
+  - type: url
+    value: "https://github.com/lyp0746/attention-sovereignty"
+    description: "源码、可复现脚本与构建流程"
+references:
+  - type: book
+    title: "心灵的分岔：从无意识到可观察——心理学流派的六次划线 / The Forking Mind: Six Ways Psychology Drew Its Lines"
+    doi: 10.5281/zenodo.24239845

@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1414" width="1000" height="1414">
+<rect width="1000" height="1414" fill="#f7f4ec"/>
+<rect x="0" y="0" width="1000" height="10" fill="#b8862f"/>
+<g stroke="#d8cfbc" stroke-width="1" fill="none" opacity="0.5">
+<path d="M620 300 L940 300 L940 560 L620 560 Z"/>
+<path d="M700 300 L700 560"/>
+<path d="M780 300 L780 560"/>
+<path d="M860 300 L860 560"/>
+<path d="M620 365 L940 365"/>
+<path d="M620 430 L940 430"/>
+<path d="M620 495 L940 495"/>
+<path d="M620 300 L940 560"/>
+<path d="M940 300 L620 560"/>
+</g>
+<circle cx="780" cy="430" r="196" fill="none" stroke="#e2dac9" stroke-width="1"/>
+<line x1="72" y1="760" x2="880" y2="760" stroke="#e2dac9" stroke-width="1"/>
+<line x1="72" y1="790" x2="800" y2="790" stroke="#e2dac9" stroke-width="1"/>
+<line x1="72" y1="820" x2="720" y2="820" stroke="#e2dac9" stroke-width="1"/>
+<line x1="72" y1="850" x2="640" y2="850" stroke="#e2dac9" stroke-width="1"/>
+<line x1="72" y1="880" x2="560" y2="880" stroke="#e2dac9" stroke-width="1"/>
+<style>text{font-family:"Times New Roman","SimSun",serif}</style>
+<text x="72" y="120" font-size="19" fill="#8a6d2f" letter-spacing="3">三层漂移　THREE LAYERS OF ATTENTION REGIMES</text>
+<text x="72" y="330" font-size="92" font-weight="700" fill="#1c1c1c">注意力的主权</text>
+<line x1="76" y1="610" x2="620" y2="610" stroke="#b8862f" stroke-width="2"/>
+<text x="76" y="665" font-size="26" fill="#3a3a3a">从火候到算法——注意力体制的三层漂移</text>
+<text x="72" y="1150" font-size="30" fill="#1c1c1c">李毅芃　著</text>
+<text x="72" y="1370" font-size="16" fill="#8a6d2f">CC BY 4.0</text>
+</svg>

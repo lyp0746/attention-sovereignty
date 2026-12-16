@@ -1,0 +1,25 @@
+{
+ "fetched": "2026-12-16",
+ "records": {
+  "10.4324/9781003401575-10": {
+   "title": "The Drift of Attention Regimes in the Age of Digital Platforms",
+   "container": "The Politics of Curiosity",
+   "publisher": "Routledge",
+   "year": 2024,
+   "authors": [
+    "Dominique Boullier"
+   ],
+   "type": "book-chapter"
+  },
+  "10.4324/9780429328480-3": {
+   "title": "Attention",
+   "container": "Innovations and Challenges in Digital Literacies",
+   "publisher": "Routledge",
+   "year": 2025,
+   "authors": [
+    "Rodney H. Jones"
+   ],
+   "type": "book-chapter"
+  }
+ }
+}

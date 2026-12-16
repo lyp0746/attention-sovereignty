@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 380" width="760" height="380" font-family="Microsoft YaHei, PingFang SC, SimHei, sans-serif">
+<rect width="760" height="380" fill="#ffffff"/>
+<defs><marker id="ar" markerWidth="9" markerHeight="9" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 Z" fill="#666666"/></marker></defs>
+<text x="380" y="36" text-anchor="middle" font-size="20" font-weight="bold" fill="#1a1a1a">真：三件可交出的东西</text>
+<text x="380" y="58" text-anchor="middle" font-size="12" fill="#666666">图 24.1　程序名，不是形容词（第 24 章）</text>
+<rect x="55" y="95" width="200" height="170" rx="8" fill="#ffffff" stroke="#2f6db0" stroke-width="1.4"/>
+<text x="155" y="130" text-anchor="middle" font-size="15" font-weight="bold" fill="#2f6db0">可查的出处</text>
+<text x="155" y="168" text-anchor="middle" font-size="11" font-weight="normal" fill="#666666">原文回到原文</text>
+<text x="155" y="194" text-anchor="middle" font-size="11" font-weight="normal" fill="#666666">读数回到数据表</text>
+<text x="155" y="220" text-anchor="middle" font-size="11" font-weight="normal" fill="#666666">data/sources/</text>
+<rect x="290" y="95" width="200" height="170" rx="8" fill="#ffffff" stroke="#2e7d32" stroke-width="1.4"/>
+<text x="390" y="130" text-anchor="middle" font-size="15" font-weight="bold" fill="#2e7d32">公开的等级</text>
+<text x="390" y="168" text-anchor="middle" font-size="11" font-weight="normal" fill="#666666">A 原文／元数据</text>
+<text x="390" y="194" text-anchor="middle" font-size="11" font-weight="normal" fill="#666666">B 摘要级</text>
+<text x="390" y="220" text-anchor="middle" font-size="11" font-weight="normal" fill="#666666">C 构造／未核</text>
+<rect x="525" y="95" width="200" height="170" rx="8" fill="#ffffff" stroke="#ef6c00" stroke-width="1.4"/>
+<text x="625" y="130" text-anchor="middle" font-size="15" font-weight="bold" fill="#ef6c00">可错的判据</text>
+<text x="625" y="168" text-anchor="middle" font-size="11" font-weight="normal" fill="#666666">每章一条</text>
+<text x="625" y="194" text-anchor="middle" font-size="11" font-weight="normal" fill="#666666">“若这条判据错了”</text>
+<text x="625" y="220" text-anchor="middle" font-size="11" font-weight="normal" fill="#666666">判决线先落盘</text>
+<text x="380" y="312" text-anchor="middle" font-size="12" font-weight="normal" fill="#1a1a1a">删掉最好用的引文，比找到十条新证据更能说明真（第 24.3 节）</text>
+<text x="380" y="342" text-anchor="middle" font-size="11" font-weight="normal" fill="#b8862f">真→善→美：顺序不可调换（同系列《守墓》第 4—6 章）</text>
+</svg>

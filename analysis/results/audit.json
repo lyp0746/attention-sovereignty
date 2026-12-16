@@ -1,0 +1,47 @@
+{
+  "A1_headings": {
+    "h1": 0,
+    "h2": 43,
+    "h3": 246,
+    "h4": 0,
+    "ids": 229,
+    "dup_ids": [],
+    "errors": []
+  },
+  "A2_figures": {
+    "img_figs": 18,
+    "missing": [],
+    "cover_ok": true,
+    "cover": "cover.svg 存在，XML 合法（1656 字节）"
+  },
+  "A3_tables": {
+    "captions": 60,
+    "missing_caption": []
+  },
+  "A4_grades": {
+    "A": 188,
+    "B": 130,
+    "C": 221
+  },
+  "A4_minus_marks": [],
+  "A5_refs": {
+    "bad": [],
+    "appendix_files": [
+      "appendix_b.html",
+      "appendix_c.html",
+      "appendix_d.html",
+      "appendix_e.html",
+      "appendix_f.html"
+    ],
+    "F_ids": [
+      "F1",
+      "F1a",
+      "F2",
+      "F3",
+      "F4",
+      "F5",
+      "F6"
+    ]
+  },
+  "A6_hygiene": []
+}

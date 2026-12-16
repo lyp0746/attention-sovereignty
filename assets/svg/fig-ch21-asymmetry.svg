@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 390" width="760" height="390" font-family="Microsoft YaHei, PingFang SC, SimHei, sans-serif">
+<rect width="760" height="390" fill="#ffffff"/>
+<defs><marker id="ar" markerWidth="9" markerHeight="9" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 Z" fill="#666666"/></marker></defs>
+<text x="380" y="36" text-anchor="middle" font-size="20" font-weight="bold" fill="#1a1a1a">三种传统：证据不对称</text>
+<text x="380" y="58" text-anchor="middle" font-size="12" fill="#666666">图 21.1　对照表 21.2 的图示（构造，C）</text>
+<rect x="50" y="90" width="200" height="175" rx="8" fill="#ffffff" stroke="#2f6db0" stroke-width="1.4"/>
+<text x="150" y="125" text-anchor="middle" font-size="17" font-weight="bold" fill="#2f6db0">内丹</text>
+<text x="150" y="165" text-anchor="middle" font-size="11" font-weight="normal" fill="#1a1a1a">多篇原文〔A〕</text>
+<text x="150" y="193" text-anchor="middle" font-size="11" font-weight="normal" fill="#666666">阳神／形神俱妙／火候</text>
+<text x="150" y="221" text-anchor="middle" font-size="11" font-weight="normal" fill="#666666">词面在，读法 C</text>
+<rect x="285" y="90" width="200" height="175" rx="8" fill="#ffffff" stroke="#2e7d32" stroke-width="1.4"/>
+<text x="385" y="125" text-anchor="middle" font-size="17" font-weight="bold" fill="#2e7d32">正念</text>
+<text x="385" y="165" text-anchor="middle" font-size="11" font-weight="normal" fill="#1a1a1a">四条摘要级读数〔B〕</text>
+<text x="385" y="193" text-anchor="middle" font-size="11" font-weight="normal" fill="#666666">−0.13／−0.70／0.53／约 0.5</text>
+<text x="385" y="221" text-anchor="middle" font-size="11" font-weight="normal" fill="#666666">F1 判不出</text>
+<rect x="520" y="90" width="200" height="175" rx="8" fill="#ffffff" stroke="#c62828" stroke-width="1.4"/>
+<text x="620" y="125" text-anchor="middle" font-size="17" font-weight="bold" fill="#c62828">瑜伽／哈他</text>
+<text x="620" y="165" text-anchor="middle" font-size="11" font-weight="normal" fill="#1a1a1a">本书未核</text>
+<text x="620" y="193" text-anchor="middle" font-size="11" font-weight="normal" fill="#666666">一件也未核到</text>
+<text x="620" y="221" text-anchor="middle" font-size="11" font-weight="normal" fill="#666666">不填</text>
+<text x="380" y="315" text-anchor="middle" font-size="12" font-weight="normal" fill="#1a1a1a">三者可有一句松散共同描述（把注意收到一处，C）；不是同一套功法</text>
+<text x="380" y="345" text-anchor="middle" font-size="11" font-weight="normal" fill="#b8862f">不排座次、不宣布疗效、不拿 SMD 当“注意力提高了多少”</text>
+</svg>
