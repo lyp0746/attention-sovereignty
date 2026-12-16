@@ -121,3 +121,11 @@
 - 补图：18 幅 SVG（`analysis/make_figures.py`）；附录 B.4 图件索引；audit：img.fig=18、缺图=无、表题 60、等级减号残留=无、交叉引用无越界。
 - 出包：`release/` 13 文件＋SHA256SUMS（印刷 303 页、电阅 389 页、EPUB 19 PNG/0 SVG/0 内联/0 缺引用；HTML、MD、cover、修订说明、数据缺口清单、欢迎补充数据）。
 - 未发布 Zenodo；待下一步（如需）：GitHub release 附件上传、Zenodo 草稿与 DOI、合集卷九接入。
+
+## 2026-12-16 收尾发布轮（只追加）
+
+- **首版发布**：Zenodo 记录 `25302895`（版本 DOI `10.5281/zenodo.25302895`，概念 `10.5281/zenodo.25302892`，16 件）；GitHub Release `2026-12-16`（14 件 ASCII 资产）；About 更新。
+- **合集卷九**：《有限系统的取舍》第十一版（2075／2490 页；Zenodo 记录 `25303131`，版本 DOI `10.5281/zenodo.25303131`）新增卷九《注意力的主权》，《热点的账单》顺延为卷十。
+- **工作台**：`assets/attention-sovereignty-station.html`（26 章／4 沙盘／F1—F6 裁决），三处同源（release／交付目录 工作台/）。
+- **登记与元信息**：`_zenodo/registry.json` 新增 works 行（序 26）、collection 更新（pages 2075/2490、items 25、记录 25303131）；`_series/registry/series.json` 十本书；AGENTS §1／§10、`_series/spec/skeleton.md` 适用行同步。
+- **仍未变的三项未核与两个指标口径**：瑜伽／哈他经典与次第；五项原则与“注意力生态”来源文本；具身／内感受文献；F3 与 F4 的指标口径（口径仍未定）。

@@ -62,3 +62,11 @@
 2026-12-16　验收（末轮统一轮）：读新增附录 B/C/E、附录 D.5／F.8、后置 6 件与全部 front 改动并复跑；修 3 处：README“骨架阶段→成稿”“两轮→四轮核对”“进合集…等书成稿过 lint→待合集轮一次改齐”；front_quickstart“一个体统→一个传统”。决定：①back_* 保留 <h2 class="chapter">（系列体例与分页需要，备忘：68 件同此）；②附录 A 留空不建（字母为语义槽、允许留空；本书无形式化推导，第 17 章只借《裂图》记号）；③发布轮与合集卷九待下轮。复跑：lint attention-sovereignty ok（127,232 / 6,289 字，附录 5 件）；build 312,844 字节；audit 全过；全库余 1 条既有 error（ExternalVerification）。
 2026-12-16　补章补图（按作者要求）：新增第 24 章《真：一份可核的诚实》（讲述，约 5,419 字）与第 25 章《善与美：谁在承担代价，以及分寸》（临界，约 5,423 字）；原第 24 章顺延为第 26 章（内容不变，节号／表号 24→26 重编号；引用处同步：ch23 结尾、front_roadmap、appendix E 表 E.1、back_epilogue、back_postscript、parts.json）；新增 18 幅矢量插图（analysis/make_figures.py → assets/svg/fig-*.svg；各章 <img> 与图注；附录 B.4 图件索引）；new 章加入“真善美”“人文关怀”关键词；附录 F 追加 F.9。重跑 lint/build。
 2026-12-16　补章补图验收与发布包：新增第 24 章（真，约 5,419 字）与第 25 章（善与美，约 5,423 字），原第 24 章顺延为第 26 章（24→26 全量重编号并同步引用）；新增 18 幅 SVG 插图（analysis/make_figures.py，附录 B.4 图件索引）；全稿 26 章、正文 138,855 字（lint 实测）、表 60、图 18、附录 5 件（6,623 字）；lint 0 error 0 warn；build：印刷版 303 页、电阅版 389 页；EPUB 经 epub_audit（19 PNG、0 SVG、0 内联、0 缺引用）；release/ 出包（13 文件＋SHA256SUMS，约 14MB）；README/RELEASE-NOTES/CITATION/book.json 同步；Zenodo 未发布。
+
+## 2026-12-16　收尾发布轮
+
+- 首版发布：Zenodo 记录 `25302895`，版本 DOI `10.5281/zenodo.25302895`，概念 DOI `10.5281/zenodo.25302892`；上传 16 件（release 14 件＋CITATION.cff，中文名文件以 ASCII 名上传）。`_zenodo/published_attention-sovereignty-2026-12-16.json` 已存。
+- GitHub：Release `2026-12-16`（14 件 ASCII 资产）；About 更新（description／homepage＝概念 DOI／topics 10 个）；`scripts/release.sh` 把工作台复制为 `release/注意力的主权.html` 并纳入 MANIFEST 与 SHA256SUMS。
+- 新增 `.zenodo.json`（中英文 RDM 元信息，related_identifiers 本次重新生成）；`CITATION.cff` 写入 doi／concept-doi／url；README 更新为已发布首版并补工作台、发布包、构建与复现一节。
+- 新增工作台 `assets/attention-sovereignty-station.html`（26 章、4 沙盘、F1—F6 裁决）；三处同源（release／交付目录 工作台/）。
+- 合集：卷九接入（《有限系统的取舍》第十一版，2075／2490 页），本书成为合集卷九。
