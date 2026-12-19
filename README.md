@@ -22,7 +22,7 @@
 
 **合集位置：卷九。**《心灵的分岔》卷八之后，《热点的账单》顺延为卷十；进合集的卷序与计数已在合集轮改齐（`合集/build_collection.py` 的 `VOLUMES`、`_series/registry/series.json`、`_zenodo/registry.json`）。
 
-## 状态（2026-12-16）
+## 状态（2026-12-16 首版；2026-12-19 本地修订）
 
 | 项 | 值 |
 |---|---|
@@ -58,8 +58,8 @@ scripts/          build.sh、release.sh、validate.sh
 
 | 文件 | 内容 |
 |---|---|
-| `attention-sovereignty-print.pdf` | A4 印刷版（303 页） |
-| `attention-sovereignty-ereader.pdf` | B5 电子阅读版（389 页） |
+| `attention-sovereignty-print.pdf` | A4 印刷版（304 页） |
+| `attention-sovereignty-ereader.pdf` | B5 电子阅读版（390 页） |
 | `attention-sovereignty.epub` | EPUB 3（图片位图化为 PNG，19 幅 PNG／0 SVG／0 内联） |
 | `attention-sovereignty.html` | 网页版（单文件） |
 | `attention-sovereignty.md` | 合并 Markdown |
