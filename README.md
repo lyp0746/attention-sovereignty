@@ -58,7 +58,7 @@ scripts/          build.sh、release.sh、validate.sh
 
 | 文件 | 内容 |
 |---|---|
-| `attention-sovereignty-print.pdf` | A4 印刷版（304 页） |
+| `attention-sovereignty-print.pdf` | A4 印刷版（305 页） |
 | `attention-sovereignty-ereader.pdf` | B5 电子阅读版（390 页） |
 | `attention-sovereignty.epub` | EPUB 3（图片位图化为 PNG，19 幅 PNG／0 SVG／0 内联） |
 | `attention-sovereignty.html` | 网页版（单文件） |
