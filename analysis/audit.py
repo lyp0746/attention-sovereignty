@@ -9,7 +9,9 @@
   A3 表：table.nat 与 caption.cap 的数量；有表无题
   A4 等级标注：〔A／甲〕〔B／乙〕〔C／丙〕计数；检查是否残留减号档 A−／B−／甲−／乙−
   A5 交叉引用：第 N 章是否越界（1—24）；第 x.y 节是否存在；附录 B—F 与登记簿 F1—F6
+  A5 延伸 docs 附录引用：docs/*.md 里的「附录 X」「附录 X.N」「表 X.N」「图 X.N」是否指向真实结构
   A6 文本卫生：未转义的 &、字面 \\n、空段落、引文之外的繁体残留、禁词
+  A7 工作痕迹：正文残留的写作过程语（访谈轮次编号、取数动作、起稿与轮次口径、留待口径）
 """
 import glob
 import html
@@ -130,9 +132,11 @@ for p in FILES:
     for mark in ("A−", "B−", "甲−", "乙−"):
         n = 0
         for m in re.finditer(re.escape(mark), s):
-            ctx = s[max(0, m.start() - 24):m.start()]
+            ctx = s[max(0, m.start() - 24):m.start()] + s[m.start():m.start() + 24]
             if "原 " in ctx or "归一" in ctx or "记作" in ctx:
                 continue        # 说明旧档的文字，不算残留
+            if "口径" in ctx or "待核" in ctx:
+                continue        # 附录 E 表 E.3 的转录档 A−（纸本待核），定义即用法，不算残留
             n += 1
         if n:
             minus.append((name, mark, n))
@@ -176,6 +180,26 @@ R["A5_refs"] = {"bad": bad_ref, "appendix_files": appx,
 report.append(("A5 交叉引用",
                f"越界/不存在={bad_ref or '无'}；附录文件={appx}；登记簿编号={sorted(F_nums)}"))
 
+# A5 延伸：附录 E 表 E.3（古籍引文总表）的编号回指。
+# 正文里凡写「表 E.3 Q××」者，必须在该表第一列找到同号一行；否则读者按号去
+# 查会查不到。这类回指是引文归并之后才出现的，故单列一块来查。
+quote_ids = set()
+appx_e = os.path.join(SOURCE, "appendix_e.html")
+if os.path.exists(appx_e):
+    s = read(appx_e)
+    for m in re.finditer(r'<tr><td class="l">([A-Z]\d{2}[a-z]?)</td>', s):
+        quote_ids.add(m.group(1))
+quote_bad = []
+for p in FILES:
+    t = text(read(p))
+    name = os.path.basename(p)
+    for m in re.finditer(r"表\s*E\.3\s*([A-Z]\d{2}[a-z]?)", t):
+        if m.group(1) not in quote_ids:
+            quote_bad.append((name, m.group(0), "表 E.3 无此编号"))
+R["A5_quote_ids"] = {"ids": sorted(quote_ids), "bad": quote_bad}
+report.append(("A5 延伸 引文表回指",
+               f"表 E.3 编号 {len(quote_ids)} 个；回指不一致={quote_bad or '无'}"))
+
 # ---------------------------------------------------------------- A6 文本卫生
 hyg = []
 QUOTE = re.compile(r"“[^”]*”")
@@ -201,6 +225,99 @@ for p in FILES:
             break
 R["A6_hygiene"] = hyg
 report.append(("A6 文本卫生", f"问题={hyg or '无'}"))
+
+# ---------------------------------------------------------------- A7 工作痕迹
+# 正文里残留的写作过程语会把读者指向无法核对的内部索引（「提问 47」查不到是
+# 什么），或暴露取数动作与生产轮次（「用户导出」「这一轮没有核」）。这类痕迹
+# 此前只在人工复读时被发现，故并入自动检查。只查无歧义的模式：本书用「本章
+# 主提问」「六个提问」作结构装置，「素材转述」「待核读」是已定义的证据状态，
+# 「起稿素材」是本书对数据源快照的正式称法（附录 B／F 与版权页都用它），三者
+# 都不算痕迹，故不进模式表。附录 D—F 的核读记录（「第二轮」「末轮统一记录」
+# 「表 D.2 末轮追加」）同理：那里「轮」是登记簿的记账单位、有节标题与表题
+# 在案，不是正文泄漏的生产语，故轮次口径在账本层不计。
+TRACE = [
+    ("访谈轮次编号", r"提问\s?[0-9]{1,2}(?![0-9])"),
+    ("作者提问字样", r"作者提问|提问清单"),
+    ("轮次口径", r"本轮|末轮|下一轮"),
+    ("留待口径", r"留待"),
+    ("取数动作", r"用户导出|用户整理|用户下载"),
+]
+LEDGER = {"appendix_d.html", "appendix_e.html", "appendix_f.html"}
+LEDGER_EXEMPT = {"轮次口径", "留待口径"}
+trace_hits = []
+for p in FILES:
+    t = text(read(p))
+    name = os.path.basename(p)
+    for label, pat in TRACE:
+        if name in LEDGER and label in LEDGER_EXEMPT:
+            continue
+        for m in re.finditer(pat, t):
+            trace_hits.append({"file": name, "issue": label,
+                               "text": t[max(0, m.start() - 18):m.start() + 22].replace("\n", " ")})
+trace_by_label = Counter(h["issue"] for h in trace_hits)
+trace_by_file = Counter(h["file"] for h in trace_hits)
+R["A7_traces"] = {"patterns": [x[0] for x in TRACE], "total": len(trace_hits),
+                  "by_label": dict(trace_by_label),
+                  "by_file_top": trace_by_file.most_common(12),
+                  "ledger_exempt": sorted(LEDGER),
+                  "hits": trace_hits}
+report.append(("A7 工作痕迹",
+               f"合计 {len(trace_hits)} 处（"
+               + ("；".join(f"{k}={v}" for k, v in trace_by_label.most_common()) or "无") + "）；"
+               f"最集中={trace_by_file.most_common(3) or '无'}；"
+               "账本层（附录 D—F）轮次／留待口径按术语不计"))
+
+# ---------------------------------------------------------------- A5 延伸 docs 附录引用
+# docs/*.md 不在上面 FILES 的扫描范围内，悬空的附录引用会长期漏检；此块以
+# source/appendix_*.html 的实际结构为准，校验 docs 里「附录 X」「附录 X.N」
+# 「表 X.N」「图 X.N」四种指向。系列约定字母是语义槽、允许留空不建，故同一行
+# 写明「留空／不建」的字母提及不算悬空。
+APPX = [f for f in sorted(os.listdir(SOURCE))
+        if f.startswith("appendix_") and f.endswith(".html")]
+APPX_LETTERS, APPX_SECS, APPX_TABS, APPX_FIGS = set(), set(), set(), set()
+for f in APPX:
+    s = read(os.path.join(SOURCE, f))
+    APPX_LETTERS.add(f[len("appendix_"):-len(".html")].upper())
+    for h in re.findall(r"<h3[^>]*>(.*?)</h3>", s, re.S):
+        m = re.match(r"([A-Z])\s*\.\s*(\d+)", text(h).strip())
+        if m:
+            APPX_SECS.add("%s.%s" % (m.group(1), m.group(2)))
+    APPX_TABS |= set(re.findall(r'<caption[^>]*><b>表\s*([A-Z]\.\d+)', s))
+    APPX_FIGS |= set(re.findall(r'<b>图\s*([A-Z]\.\d+)', s))
+EMPTY_MARK = ("留空", "不建", "未建")
+DOCS_DIR = os.path.join(BOOK, "docs")
+DOC_FILES = sorted(os.listdir(DOCS_DIR)) if os.path.isdir(DOCS_DIR) else []
+docs_bad = []
+for f in DOC_FILES:
+    if not f.endswith(".md"):
+        continue
+    for i, ln in enumerate(read(os.path.join(DOCS_DIR, f)).split("\n"), 1):
+        for m in re.finditer(r"附录\s*([A-Z])(?!\w)", ln):
+            if m.group(1) in APPX_LETTERS or any(k in ln for k in EMPTY_MARK):
+                continue
+            docs_bad.append({"file": f, "line": i, "issue": "附录字母不存在 " + m.group(1),
+                             "text": ln.strip()[:80]})
+        for m in re.finditer(r"附录\s*([A-Z])\.(\d+)", ln):
+            k = "%s.%s" % (m.group(1), m.group(2))
+            if m.group(1) in APPX_LETTERS and k not in APPX_SECS:
+                docs_bad.append({"file": f, "line": i, "issue": "附录子节不存在 " + k,
+                                 "text": ln.strip()[:80]})
+        for pat, valid, vletters, label in ((r"表\s*([A-Z])\.(\d+)", APPX_TABS,
+                                            {x.split(".")[0] for x in APPX_TABS}, "附录表号不存在"),
+                                           (r"图\s*([A-Z])\.(\d+)", APPX_FIGS,
+                                            {x.split(".")[0] for x in APPX_FIGS}, "附录图号不存在")):
+            for m in re.finditer(pat, ln):
+                k = "%s.%s" % (m.group(1), m.group(2))
+                if m.group(1) in vletters and k not in valid:
+                    docs_bad.append({"file": f, "line": i, "issue": label + " " + k,
+                                     "text": ln.strip()[:80]})
+R["A5_docs_appendix"] = {"appendix_files": APPX, "letters": sorted(APPX_LETTERS),
+                         "sections": sorted(APPX_SECS), "tables": len(APPX_TABS),
+                         "figures": len(APPX_FIGS), "bad": docs_bad}
+report.append(("A5 延伸 docs 附录引用",
+               f"附录 {', '.join(sorted(APPX_LETTERS)) or '无'}；"
+               f"已核子节 {len(APPX_SECS)}／表 {len(APPX_TABS)}／图 {len(APPX_FIGS)}；"
+               f"悬空引用={docs_bad or '无'}"))
 
 # ---------------------------------------------------------------- 写出
 with open(os.path.join(OUT, "audit.json"), "w", encoding="utf-8") as f:

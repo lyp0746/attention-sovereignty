@@ -2,9 +2,9 @@
   "A1_headings": {
     "h1": 0,
     "h2": 43,
-    "h3": 247,
+    "h3": 249,
     "h4": 0,
-    "ids": 230,
+    "ids": 232,
     "dup_ids": [],
     "errors": []
   },
@@ -12,16 +12,16 @@
     "img_figs": 18,
     "missing": [],
     "cover_ok": true,
-    "cover": "cover.svg 存在，XML 合法（1656 字节）"
+    "cover": "cover.svg 存在，XML 合法（1899 字节）"
   },
   "A3_tables": {
-    "captions": 60,
+    "captions": 62,
     "missing_caption": []
   },
   "A4_grades": {
     "A": 188,
     "B": 130,
-    "C": 221
+    "C": 225
   },
   "A4_minus_marks": [],
   "A5_refs": {
@@ -43,5 +43,106 @@
       "F6"
     ]
   },
-  "A6_hygiene": []
+  "A5_quote_ids": {
+    "ids": [
+      "D01",
+      "D02",
+      "K01",
+      "K03",
+      "K04",
+      "K05",
+      "K06",
+      "N02",
+      "Q01",
+      "Q02",
+      "Q03",
+      "Q04",
+      "Q05",
+      "Q06",
+      "Q07",
+      "Q08",
+      "Q09",
+      "Q10",
+      "Q11",
+      "Q12",
+      "Q13",
+      "Q13b",
+      "Q13c",
+      "Q14",
+      "Q15",
+      "R01",
+      "R02",
+      "R03"
+    ],
+    "bad": []
+  },
+  "A6_hygiene": [],
+  "A7_traces": {
+    "patterns": [
+      "访谈轮次编号",
+      "作者提问字样",
+      "轮次口径",
+      "留待口径",
+      "取数动作"
+    ],
+    "total": 0,
+    "by_label": {},
+    "by_file_top": [],
+    "ledger_exempt": [
+      "appendix_d.html",
+      "appendix_e.html",
+      "appendix_f.html"
+    ],
+    "hits": []
+  },
+  "A5_docs_appendix": {
+    "appendix_files": [
+      "appendix_b.html",
+      "appendix_c.html",
+      "appendix_d.html",
+      "appendix_e.html",
+      "appendix_f.html"
+    ],
+    "letters": [
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+    ],
+    "sections": [
+      "B.1",
+      "B.2",
+      "B.3",
+      "B.4",
+      "B.5",
+      "C.1",
+      "C.2",
+      "C.3",
+      "C.4",
+      "D.1",
+      "D.2",
+      "D.3",
+      "D.4",
+      "D.5",
+      "E.1",
+      "E.2",
+      "E.3",
+      "E.4",
+      "E.5",
+      "F.1",
+      "F.10",
+      "F.2",
+      "F.3",
+      "F.4",
+      "F.5",
+      "F.6",
+      "F.7",
+      "F.8",
+      "F.9"
+    ],
+    "tables": 10,
+    "figures": 0,
+    "bad": []
+  }
 }
